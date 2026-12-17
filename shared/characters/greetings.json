@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "timeZone": "Asia/Taipei",
+  "displaySeconds": 5,
+  "reviewStatus": "draft-pending-language-review",
+  "characters": {
+    "douzai": {"name": "豆仔"},
+    "wanzai": {"name": "丸仔"}
+  },
+  "phrases": [
+    {"id":"morning","characterIds":["douzai","wanzai"],"taigi":"𠢕早！","tailo":"Gâu-tsá!","mandarin":"早安！","hours":[[5,11]],"contexts":["greeting"],"audio":""},
+    {"id":"meal-question","characterIds":["douzai","wanzai"],"taigi":"食飽未？","tailo":"Tsia̍h-pá--buē?","mandarin":"吃飽了嗎？","hours":[[11,14],[17,20]],"contexts":["greeting"],"audio":""},
+    {"id":"evening","characterIds":["douzai","wanzai"],"taigi":"暗安！","tailo":"Àm-an!","mandarin":"晚安！","hours":[[18,24],[0,5]],"contexts":["greeting"],"audio":""},
+    {"id":"hello","characterIds":["douzai","wanzai"],"taigi":"你好！","tailo":"Lí hó!","mandarin":"你好！","hours":[[0,24]],"contexts":["greeting"],"audio":""},
+    {"id":"welcome","characterIds":["douzai","wanzai"],"taigi":"真歡喜看著你！","tailo":"Tsin huann-hí khuànn-tio̍h lí!","mandarin":"很高興見到你！","hours":[[0,24]],"contexts":["greeting"],"audio":""},
+    {"id":"meal-reply","characterIds":["douzai","wanzai"],"taigi":"食飽矣！","tailo":"Tsia̍h-pá--ah!","mandarin":"吃飽了！","hours":[[11,14],[17,20]],"contexts":["greeting","reply"],"audio":""},
+    {"id":"tomorrow","characterIds":["douzai","wanzai"],"taigi":"明仔載見！","tailo":"Bîn-á-tsài kiàn!","mandarin":"明天見！","hours":[[19,24],[0,5]],"contexts":["greeting","farewell"],"audio":""},
+    {"id":"thanks","characterIds":["douzai","wanzai"],"taigi":"多謝！","tailo":"To-siā!","mandarin":"謝謝！","hours":[[0,24]],"contexts":["greeting","thanks"],"audio":""}
+  ]
+}

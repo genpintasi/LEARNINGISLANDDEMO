@@ -1,0 +1,14 @@
+@font-face{font-family:"Island Greeting";src:url("../../assets/fonts/island-greeting.ttf") format("truetype");font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:"Island Greeting";src:url("../../assets/fonts/island-gau.ttf") format("truetype");font-style:normal;font-weight:400;font-display:swap;unicode-range:U+20895}
+@font-face{font-family:"Island Tailo";src:url("../../assets/fonts/island-tailo.ttf") format("truetype");font-style:normal;font-weight:400;font-display:swap}
+.character-greetings{position:absolute;inset:0;pointer-events:none;z-index:8;overflow:hidden}
+.character-bubble{position:absolute;box-sizing:border-box;width:244px;max-width:calc(100% - 20px);padding:12px 16px;border:1px solid #e5dfcf;border-radius:21px;background:#fffdf3;color:#284754;box-shadow:0 7px 20px #31536329;text-align:center;font-family:"Island Greeting","Microsoft JhengHei",sans-serif;font-weight:400;line-height:1.55;will-change:transform,opacity}
+.character-bubble[hidden],.character-greetings [hidden]{display:none!important}
+.greeting-name{font:11px/1.5 "Microsoft JhengHei",sans-serif;letter-spacing:.08em;color:#647c83}
+.greeting-taigi{font-size:20px;white-space:normal;overflow-wrap:anywhere}
+.greeting-tailo{font-family:"Island Tailo","Segoe UI",sans-serif;font-size:12px;overflow-wrap:anywhere}.greeting-mandarin{font-size:11px;color:#6b7d83}
+.greeting-play{pointer-events:auto;min-height:32px;border:0;border-radius:10px;background:#e9f1ed;color:#284754;margin-top:5px;padding:4px 12px;font:12px sans-serif;cursor:pointer}
+.greeting-leader{position:absolute;inset:0;width:100%;height:100%;overflow:visible}.greeting-leader line{stroke:#fffdf3;stroke-width:3;stroke-linecap:round;filter:drop-shadow(0 1px 1px #31536330)}
+.greeting-hover{position:absolute;width:24px;height:10px;border:2px solid #fff9de;border-radius:50%;box-shadow:0 0 9px #fff9dfb3;transform:translate(-50%,-50%)}
+.greeting-access{position:absolute;left:12px;top:12px;pointer-events:auto;transform:translateY(-180px);background:#fffdf3;color:#284754;border:2px solid #284754;border-radius:12px;padding:10px;font:14px sans-serif}.greeting-access:focus{transform:none}.greeting-access+.greeting-access:focus{top:60px}
+@media(max-width:600px){.character-bubble{width:220px;padding:10px 13px}.greeting-taigi{font-size:19px}}

@@ -1,0 +1,656 @@
+{
+  "schemaVersion": 1,
+  "websiteTitle": "台語島",
+  "websiteSubtitle": "Taiwanese Learning Island",
+  "description": "讓每一次探索，都成為學習的起點。跟著藍鯨，一起發現台語的無限可能。",
+  "heroTitle": "一座島嶼，\n無限學習的可能。",
+  "heroKicker": "EXPLORE · LEARN · CONNECT",
+  "menuTitle": "今天，想去哪裡探索？",
+  "menuKicker": "YOUR LEARNING JOURNEY",
+  "footerText": "用台語，連結每一種可能。",
+  "theme": {
+    "sky": "#87C6E5",
+    "coral": "#E98B80",
+    "cream": "#F7F3E8",
+    "sage": "#A7BEA1",
+    "yellow": "#F2D28B",
+    "navy": "#355873",
+    "mist": "#DCE8F0"
+  },
+  "educationLevels": [
+    {
+      "id": "primary",
+      "name": "國小",
+      "order": 0
+    },
+    {
+      "id": "junior",
+      "name": "國中",
+      "order": 1
+    },
+    {
+      "id": "senior",
+      "name": "高中",
+      "order": 2
+    }
+  ],
+  "volumes": [
+    {
+      "id": "p1",
+      "name": "第一冊",
+      "levelId": "primary",
+      "order": 0
+    },
+    {
+      "id": "j1",
+      "name": "第一冊",
+      "levelId": "junior",
+      "order": 0
+    },
+    {
+      "id": "s0",
+      "name": "全一冊",
+      "levelId": "senior",
+      "order": 0
+    },
+    {
+      "id": "p2",
+      "name": "第二冊",
+      "levelId": "primary",
+      "order": 1
+    },
+    {
+      "id": "j2",
+      "name": "第二冊",
+      "levelId": "junior",
+      "order": 1
+    },
+    {
+      "id": "s1",
+      "name": "第一冊",
+      "levelId": "senior",
+      "order": 1
+    },
+    {
+      "id": "p3",
+      "name": "第三冊",
+      "levelId": "primary",
+      "order": 2
+    },
+    {
+      "id": "j3",
+      "name": "第三冊",
+      "levelId": "junior",
+      "order": 2
+    },
+    {
+      "id": "s2",
+      "name": "第二冊",
+      "levelId": "senior",
+      "order": 2
+    },
+    {
+      "id": "p4",
+      "name": "第四冊",
+      "levelId": "primary",
+      "order": 3
+    },
+    {
+      "id": "j4",
+      "name": "第四冊",
+      "levelId": "junior",
+      "order": 3
+    },
+    {
+      "id": "p5",
+      "name": "第五冊",
+      "levelId": "primary",
+      "order": 4
+    },
+    {
+      "id": "p6",
+      "name": "第六冊",
+      "levelId": "primary",
+      "order": 5
+    },
+    {
+      "id": "p7",
+      "name": "第七冊",
+      "levelId": "primary",
+      "order": 6
+    },
+    {
+      "id": "p8",
+      "name": "第八冊",
+      "levelId": "primary",
+      "order": 7
+    },
+    {
+      "id": "p9",
+      "name": "第九冊",
+      "levelId": "primary",
+      "order": 8
+    },
+    {
+      "id": "p10",
+      "name": "第十冊",
+      "levelId": "primary",
+      "order": 9
+    },
+    {
+      "id": "p11",
+      "name": "第十一冊",
+      "levelId": "primary",
+      "order": 10
+    },
+    {
+      "id": "p12",
+      "name": "第十二冊",
+      "levelId": "primary",
+      "order": 11
+    }
+  ],
+  "buildings": [
+    {
+      "id": "school",
+      "name": "台語學校",
+      "description": "從第一聲問候開始，打開台語學習的世界。這裡收藏各冊教材與電子書，陪伴每一段學習旅程。",
+      "icon": "校",
+      "color": "#E98B80",
+      "kind": "school",
+      "position": [
+        -3.6,
+        1.55,
+        -1.25
+      ],
+      "rotation": 0,
+      "scale": 1,
+      "model": "",
+      "order": 0
+    },
+    {
+      "id": "library",
+      "name": "圖書館",
+      "description": "在文字之間，發現更多台語的美好。探索延伸閱讀、字冊與拼音資源。",
+      "icon": "冊",
+      "color": "#A7BEA1",
+      "kind": "library",
+      "position": [
+        -1.2,
+        1.55,
+        -1.25
+      ],
+      "rotation": 0,
+      "scale": 1,
+      "model": "",
+      "order": 1
+    },
+    {
+      "id": "exam",
+      "name": "考試院",
+      "description": "讓每一步學習，都看得見成長。依需求挑選評量、學習單與練習資源。",
+      "icon": "試",
+      "color": "#F2D28B",
+      "kind": "exam",
+      "position": [
+        1.2,
+        1.55,
+        -1.25
+      ],
+      "rotation": 0,
+      "scale": 1,
+      "model": "",
+      "order": 2
+    },
+    {
+      "id": "music",
+      "name": "音樂館",
+      "description": "用耳朵感受語言的節奏。一起聽見台語自然又溫暖的聲音。",
+      "icon": "♫",
+      "color": "#87C6E5",
+      "kind": "music",
+      "position": [
+        3.6,
+        1.55,
+        -1.25
+      ],
+      "rotation": 0,
+      "scale": 1,
+      "model": "",
+      "order": 3
+    },
+    {
+      "id": "cinema",
+      "name": "真平電影院",
+      "description": "跟著故事認識台語。教學影片、動畫與劇本，讓課堂更有畫面。",
+      "icon": "映",
+      "color": "#D4A6AD",
+      "kind": "cinema",
+      "position": [
+        -3.6,
+        1.55,
+        1.25
+      ],
+      "rotation": 0,
+      "scale": 1,
+      "model": "",
+      "order": 4
+    },
+    {
+      "id": "cloud",
+      "name": "雲端學院",
+      "description": "為每一堂好課，準備更多靈感。教學簡報、簡案及統整計畫一次整理。",
+      "icon": "雲",
+      "color": "#A3B9D5",
+      "kind": "cloud",
+      "position": [
+        -1.2,
+        1.55,
+        1.25
+      ],
+      "rotation": 0,
+      "scale": 1,
+      "model": "",
+      "order": 5
+    },
+    {
+      "id": "park",
+      "name": "遊樂園",
+      "description": "把學習變成一場有趣的冒險。透過互動遊戲，練習開口說台語。",
+      "icon": "玩",
+      "color": "#E7B879",
+      "kind": "park",
+      "position": [
+        1.2,
+        1.55,
+        1.25
+      ],
+      "rotation": 0,
+      "scale": 1,
+      "model": "",
+      "order": 6
+    },
+    {
+      "id": "news",
+      "name": "新聞館",
+      "description": "島上的新鮮事，都在這裡。掌握教材更新、最新消息及研習活動。",
+      "icon": "訊",
+      "color": "#9DBBAF",
+      "kind": "news",
+      "position": [
+        3.6,
+        1.55,
+        1.25
+      ],
+      "rotation": 0,
+      "scale": 1,
+      "model": "",
+      "order": 7
+    }
+  ],
+  "resources": [
+    {
+      "id": "r01",
+      "buildingId": "school",
+      "name": "各冊教材 PDF",
+      "description": "依教育階段與冊別選擇教材。",
+      "category": "教材資源",
+      "order": 0,
+      "url": "",
+      "levelIds": [
+        "primary"
+      ],
+      "volumeIds": [
+        "p1"
+      ]
+    },
+    {
+      "id": "r03",
+      "buildingId": "library",
+      "name": "教學小幫手",
+      "description": "課堂教學的輔助資源。",
+      "category": "延伸閱讀",
+      "order": 0,
+      "url": "",
+      "levelIds": [],
+      "volumeIds": []
+    },
+    {
+      "id": "r07",
+      "buildingId": "exam",
+      "name": "月考評量",
+      "description": "階段學習成果評量。",
+      "category": "評量測驗",
+      "order": 0,
+      "url": "",
+      "levelIds": [],
+      "volumeIds": []
+    },
+    {
+      "id": "r14",
+      "buildingId": "music",
+      "name": "教用音檔",
+      "description": "教師課堂使用音檔。",
+      "category": "聽力資源",
+      "order": 0,
+      "url": "",
+      "levelIds": [],
+      "volumeIds": []
+    },
+    {
+      "id": "r16",
+      "buildingId": "cinema",
+      "name": "教學影音",
+      "description": "影音教學資源。",
+      "category": "影音資源",
+      "order": 0,
+      "url": "",
+      "levelIds": [],
+      "volumeIds": []
+    },
+    {
+      "id": "r19",
+      "buildingId": "cloud",
+      "name": "教學 PPT",
+      "description": "教師備課簡報。",
+      "category": "教師備課",
+      "order": 0,
+      "url": "",
+      "levelIds": [],
+      "volumeIds": []
+    },
+    {
+      "id": "r22",
+      "buildingId": "park",
+      "name": "Kahoot",
+      "description": "課堂即時問答遊戲。",
+      "category": "互動遊戲",
+      "order": 0,
+      "url": "",
+      "levelIds": [],
+      "volumeIds": []
+    },
+    {
+      "id": "r25",
+      "buildingId": "news",
+      "name": "最新消息",
+      "description": "台語島最新動態。",
+      "category": "島上消息",
+      "order": 0,
+      "url": "",
+      "levelIds": [],
+      "volumeIds": []
+    },
+    {
+      "id": "r02",
+      "buildingId": "school",
+      "name": "電子書",
+      "description": "翻開教材，開始閱讀。",
+      "category": "教材資源",
+      "order": 1,
+      "url": "",
+      "levelIds": [],
+      "volumeIds": [
+        "j1"
+      ]
+    },
+    {
+      "id": "r04",
+      "buildingId": "library",
+      "name": "字冊",
+      "description": "認識台語文字與詞彙。",
+      "category": "延伸閱讀",
+      "order": 1,
+      "url": "",
+      "levelIds": [],
+      "volumeIds": []
+    },
+    {
+      "id": "r08",
+      "buildingId": "exam",
+      "name": "單元練習",
+      "description": "各單元重點練習。",
+      "category": "評量測驗",
+      "order": 1,
+      "url": "",
+      "levelIds": [],
+      "volumeIds": []
+    },
+    {
+      "id": "r15",
+      "buildingId": "music",
+      "name": "學用音檔",
+      "description": "學生聆聽與練習音檔。",
+      "category": "聽力資源",
+      "order": 1,
+      "url": "",
+      "levelIds": [],
+      "volumeIds": []
+    },
+    {
+      "id": "r17",
+      "buildingId": "cinema",
+      "name": "動畫",
+      "description": "故事動畫與情境學習。",
+      "category": "影音資源",
+      "order": 1,
+      "url": "",
+      "levelIds": [],
+      "volumeIds": []
+    },
+    {
+      "id": "r20",
+      "buildingId": "cloud",
+      "name": "教學簡案",
+      "description": "教學流程參考。",
+      "category": "教師備課",
+      "order": 1,
+      "url": "",
+      "levelIds": [],
+      "volumeIds": []
+    },
+    {
+      "id": "r23",
+      "buildingId": "park",
+      "name": "Wordwall",
+      "description": "互動練習活動。",
+      "category": "互動遊戲",
+      "order": 1,
+      "url": "",
+      "levelIds": [],
+      "volumeIds": []
+    },
+    {
+      "id": "r26",
+      "buildingId": "news",
+      "name": "教材更新",
+      "description": "教材版本及資源更新。",
+      "category": "島上消息",
+      "order": 1,
+      "url": "",
+      "levelIds": [],
+      "volumeIds": []
+    },
+    {
+      "id": "r05",
+      "buildingId": "library",
+      "name": "國語對照",
+      "description": "語詞對照與學習輔助。",
+      "category": "語文工具",
+      "order": 2,
+      "url": "",
+      "levelIds": [],
+      "volumeIds": []
+    },
+    {
+      "id": "r09",
+      "buildingId": "exam",
+      "name": "音標相關資源",
+      "description": "音標學習與練習。",
+      "category": "語音練習",
+      "order": 2,
+      "url": "",
+      "levelIds": [],
+      "volumeIds": []
+    },
+    {
+      "id": "r18",
+      "buildingId": "cinema",
+      "name": "動畫劇本",
+      "description": "動畫對話與劇本。",
+      "category": "文字資源",
+      "order": 2,
+      "url": "",
+      "levelIds": [],
+      "volumeIds": []
+    },
+    {
+      "id": "r21",
+      "buildingId": "cloud",
+      "name": "統整計畫書",
+      "description": "課程統整與規劃。",
+      "category": "教師備課",
+      "order": 2,
+      "url": "",
+      "levelIds": [],
+      "volumeIds": []
+    },
+    {
+      "id": "r24",
+      "buildingId": "park",
+      "name": "網頁小遊戲",
+      "description": "探索有趣的台語遊戲。",
+      "category": "互動遊戲",
+      "order": 2,
+      "url": "",
+      "levelIds": [],
+      "volumeIds": []
+    },
+    {
+      "id": "r27",
+      "buildingId": "news",
+      "name": "研習活動",
+      "description": "教師研習與活動資訊。",
+      "category": "島上消息",
+      "order": 2,
+      "url": "",
+      "levelIds": [],
+      "volumeIds": []
+    },
+    {
+      "id": "resource-a3009268-9db2-4728-bb6b-5fe820e60ced",
+      "buildingId": "school",
+      "name": "新的學習資源",
+      "description": "",
+      "category": "學習資源",
+      "order": 2,
+      "url": "",
+      "levelIds": [
+        "senior"
+      ],
+      "volumeIds": [
+        "s0"
+      ]
+    },
+    {
+      "id": "r06",
+      "buildingId": "library",
+      "name": "台羅拼音符號表",
+      "description": "台羅拼音學習參考。",
+      "category": "語文工具",
+      "order": 3,
+      "url": "",
+      "levelIds": [],
+      "volumeIds": []
+    },
+    {
+      "id": "r10",
+      "buildingId": "exam",
+      "name": "隨堂練習",
+      "description": "課堂即時練習。",
+      "category": "課堂練習",
+      "order": 3,
+      "url": "",
+      "levelIds": [],
+      "volumeIds": []
+    },
+    {
+      "id": "resource-0373f03d-85ab-4a64-9998-190a475a6349",
+      "buildingId": "school",
+      "name": "新的學習資源",
+      "description": "",
+      "category": "學習資源",
+      "order": 3,
+      "url": "",
+      "levelIds": [],
+      "volumeIds": []
+    },
+    {
+      "id": "r11",
+      "buildingId": "exam",
+      "name": "學習單",
+      "description": "延伸學習活動。",
+      "category": "課堂練習",
+      "order": 4,
+      "url": "",
+      "levelIds": [],
+      "volumeIds": []
+    },
+    {
+      "id": "r12",
+      "buildingId": "exam",
+      "name": "題庫",
+      "description": "依需求挑選練習題目。",
+      "category": "評量測驗",
+      "order": 5,
+      "url": "",
+      "levelIds": [],
+      "volumeIds": []
+    },
+    {
+      "id": "r13",
+      "buildingId": "exam",
+      "name": "線上題庫",
+      "description": "線上互動評量。",
+      "category": "評量測驗",
+      "order": 6,
+      "url": "",
+      "levelIds": [],
+      "volumeIds": []
+    }
+  ],
+  "contentBlocks": [
+    {
+      "id": "welcome",
+      "buildingId": "",
+      "type": "paragraph",
+      "text": "歡迎登島。選擇一座場館，展開你的台語學習旅程。",
+      "order": 0
+    }
+  ],
+  "socialLinks": [
+    {
+      "id": "social-line",
+      "name": "LINE",
+      "order": 0,
+      "url": ""
+    },
+    {
+      "id": "social-facebook",
+      "name": "Facebook",
+      "order": 1,
+      "url": ""
+    },
+    {
+      "id": "social-instagram",
+      "name": "Instagram",
+      "order": 2,
+      "url": ""
+    }
+  ],
+  "scene": {
+    "model": "",
+    "background": "#EAF3F7",
+    "maxBuildings": 8
+  }
+}

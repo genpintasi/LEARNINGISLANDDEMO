@@ -1,0 +1,14 @@
+.scene-host[data-time-environment]{background:linear-gradient(180deg,var(--env-sky-top) 0%,var(--env-sky-mid) 47%,var(--env-sky-bottom) 100%)}
+.island-celestials{position:absolute;inset:0;pointer-events:none;overflow:hidden;opacity:var(--env-night,0)}
+.island-moon{position:absolute;right:8%;top:10%;width:34px;height:34px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff9de,#e4e4d9 65%,#c4cbdd);box-shadow:0 0 22px 6px #f6edce20}
+.island-star{position:absolute;width:2px;height:2px;border-radius:50%;background:#fff9e5;box-shadow:0 0 3px #fff9df80}
+.day-night-scope .stage-intro,.day-night-scope .canvas-title{background:rgba(var(--env-copy-rgb,255,253,243),var(--env-copy-opacity,0));outline:8px solid rgba(var(--env-copy-rgb,255,253,243),var(--env-copy-opacity,0));border-radius:8px;color:var(--env-copy-ink,#183B50)}
+.day-night-scope .stage-intro h1,.day-night-scope .canvas-title h1{color:var(--env-copy-ink,#183B50)}
+.day-night-scope .stage-intro p,.day-night-scope .canvas-title p,.day-night-scope .eyebrow{color:var(--env-copy-muted,#294D61)}
+.day-night-scope .scene-hint,.day-night-scope .stage-coordinate,.day-night-scope .canvas-view-label{color:var(--env-copy-ink,#183B50);background:rgba(var(--env-copy-rgb,255,253,243),var(--env-copy-opacity,0));outline:4px solid rgba(var(--env-copy-rgb,255,253,243),var(--env-copy-opacity,0));border-radius:4px}
+.day-night-scope .scene-toolbar{background:#fffdf5f5;box-shadow:0 4px 20px var(--env-ui-shadow,#29466024);border:1px solid #e8e5d5;color:#274C63}
+.scene-host[data-time-environment] .scene-label{background:#fffdf5fa;color:#284E64;border-color:#fffdf5;box-shadow:0 3px 12px var(--env-ui-shadow,#29466024)}
+.scene-host[data-time-environment] .scene-label.selected{background:#294F69;border-color:#ecdfbd;color:#fffdf3}
+.scene-host[data-time-environment] .character-bubble{color:#284754;background:#fffdf3;box-shadow:0 7px 20px var(--env-ui-shadow,#29466029)}
+.scene-host[data-time-environment] .greeting-name,.scene-host[data-time-environment] .greeting-mandarin{color:#516872}
+@media(max-width:600px){.island-moon{width:24px;height:24px;right:8%;top:9%}}
